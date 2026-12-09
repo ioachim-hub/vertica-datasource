@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.0.18 (2026-12-09)
+
+### Security
+
+- Build with Go 1.26.12 to fix CVE-2026-97053 (HTTPS proxy HTTP/2 connection
+  pooling), CVE-2026-97047 (quadratic HTTP/2 trailer CPU) and CVE-2026-97044
+  (IDNA Punycode CPU) in `net/http`.
+- Upgrade `golang.org/x/net` to v0.64.0 for the matching `idna` and `http2`
+  trailer fixes.
+
 ## 2.0.17 (2026-11-17)
 
 ### Security
