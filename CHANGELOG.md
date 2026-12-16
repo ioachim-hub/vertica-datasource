@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.19 (2026-12-16)
+
+### Security
+
+- Upgrade `google.golang.org/grpc` to v1.85.1 (memory kept by rejected RPCs).
+- Upgrade the OpenTelemetry modules to v1.48.0, `jaegerremote` to v0.39.0 (memory exhaustion from oversized sampling responses) and `otelhttptrace` to v0.73.0 (sensitive response headers in spans).
+
 ## 2.0.18 (2026-12-09)
 
 ### Security
